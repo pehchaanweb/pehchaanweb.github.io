@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="hi-IN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>पहचान WEB — Aapki dukaan ki pehchaan, ab online | ₹999 Website</title>
+<meta name="description" content="Pehchaan Web: ₹999 mein aapki dukaan ki website — WhatsApp button, Google Maps location aur free QR code ke saath. Mumbai, Maharashtra.">
+<meta property="og:title" content="पहचान WEB — ₹999 mein aapki dukaan ki website">
+<meta property="og:description" content="Website + WhatsApp button + Google Maps location + Free QR code. Sirf ₹999.">
+<meta name="theme-color" content="#FFD000">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Mukta:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--y:#FFD000;--y2:#FFE76A;--k:#111;--r:#E11D2A;--g:#1FA855;--muted:#4a4a4a;--rad:22px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Mukta',system-ui,sans-serif;color:var(--k);background:#FFFBEA;line-height:1.5;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.display{font-family:'Anton',sans-serif;font-weight:400;letter-spacing:.3px;line-height:1.03}
+.ico{width:22px;height:22px;fill:currentColor;flex-shrink:0}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:inherit;font-weight:700;font-size:1.08rem;padding:13px 24px;border-radius:999px;border:3px solid var(--k);cursor:pointer;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(-2px,-2px)}
+.btn-wa{background:var(--g);color:#fff;box-shadow:5px 5px 0 var(--k)}
+.btn-wa:hover{box-shadow:7px 7px 0 var(--k)}
+.btn-light{background:#fff;color:var(--k);box-shadow:5px 5px 0 var(--k)}
+.btn-light:hover{box-shadow:7px 7px 0 var(--k)}
+.btn-y{background:var(--y);color:var(--k);box-shadow:5px 5px 0 var(--y2)}
+
+/* Nav */
+nav{position:sticky;top:0;z-index:60;background:var(--y);border-bottom:3px solid var(--k)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:baseline;gap:6px;font-weight:800}
+.logo .hi{font-size:1.75rem;line-height:1}
+.logo .en{font-family:'Anton';font-size:1.6rem;line-height:1}
+.nav-links{display:flex;gap:26px;font-weight:600}
+.nav-links a:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}
+.nav-cta{padding:9px 18px;font-size:.98rem;box-shadow:3px 3px 0 var(--k)}
+
+/* Hero */
+.hero{background-color:var(--y);background-image:radial-gradient(rgba(0,0,0,.09) 1.5px,transparent 1.6px);background-size:22px 22px;padding:56px 0 90px;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--k);color:var(--y);font-weight:700;padding:6px 14px;border-radius:999px;font-size:.92rem}
+.hero h1{font-size:clamp(3rem,7.2vw,5.8rem);margin:18px 0 18px}
+.mark{background:var(--k);color:var(--y);padding:0 .14em;display:inline-block;transform:rotate(-1.5deg);border-radius:6px}
+.hero p.lead{font-size:1.25rem;max-width:520px;font-weight:500}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:16px;margin:28px 0 22px}
+.ticks{display:flex;flex-wrap:wrap;gap:10px 22px;font-weight:700}
+.ticks span::before{content:"✔ ";font-weight:800}
+
+.phone-wrap{position:relative;display:flex;justify-content:center;padding:20px 0}
+.phone{width:290px;height:590px;background:#111;border-radius:46px;padding:12px;box-shadow:0 35px 60px rgba(0,0,0,.35);transform:rotate(-3deg);animation:float 5s ease-in-out infinite;position:relative}
+.screen{background:#fff;border-radius:35px;height:100%;overflow:hidden;position:relative;padding:40px 14px 14px}
+.screen::before{content:"";position:absolute;top:8px;left:50%;transform:translateX(-50%);width:96px;height:24px;background:#111;border-radius:14px}
+.url{display:flex;align-items:center;gap:6px;background:#f0f0f0;border-radius:999px;padding:5px 12px;font-size:.8rem;color:#333}
+.demo-tag{position:absolute;top:44px;right:16px;background:var(--r);color:#fff;font-size:.62rem;font-weight:800;padding:1px 7px;border-radius:6px;letter-spacing:.5px}
+.shop{display:flex;gap:10px;align-items:center;margin:14px 2px 10px}
+.shop-ico{font-size:1.9rem}
+.shop b{display:block;font-size:1.02rem;line-height:1.15}
+.shop small{color:#555;font-size:.78rem}
+.wa-mini{display:flex;align-items:center;justify-content:center;gap:6px;background:var(--g);color:#fff;font-weight:700;border-radius:10px;padding:7px;font-size:.85rem}
+.wa-mini .ico{width:16px;height:16px}
+.shelf{margin:12px 0;border-radius:12px;overflow:hidden;background:#5b3a22;padding:6px 6px 0}
+.shelf i{display:block;height:28px;margin-bottom:6px;border-bottom:4px solid #3c2414;background:repeating-linear-gradient(90deg,#e63946 0 12px,#f4a261 12px 22px,#2a9d8f 22px 34px,#e9c46a 34px 44px,#fff 44px 50px,#457b9d 50px 62px,transparent 62px 66px)}
+.shelf i:nth-child(2){background-position:20px 0}
+.shelf i:nth-child(3){background-position:41px 0}
+.rows div{display:flex;gap:8px;font-size:.74rem;margin:6px 2px;line-height:1.25}
+.rows b{display:block;font-size:.8rem}
+.mini-map{height:58px;border-radius:10px;margin-top:8px;background:linear-gradient(#e4e4e4 0 0) 0 45%/100% 4px no-repeat,linear-gradient(90deg,#e4e4e4 0 0) 60% 0/4px 100% no-repeat,#f3f3f3;position:relative}
+.mini-map::after{content:"📍";position:absolute;left:55%;top:8px;font-size:1.3rem}
+.swap{transition:opacity .35s}
+.swap.fade{opacity:0}
+.sticker{position:absolute;top:-6px;right:-4px;width:150px;height:150px;border-radius:50%;background:var(--r);border:6px solid #fff;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(0,0,0,.3);transform:rotate(12deg);animation:wobble 3s ease-in-out infinite;z-index:3}
+.sticker small{font-weight:800;font-size:.95rem;letter-spacing:1px;margin-bottom:-6px}
+.sticker span{font-family:'Anton';font-size:2.9rem;line-height:1.1}
+@keyframes float{50%{transform:rotate(-3deg) translateY(-12px)}}
+@keyframes wobble{50%{transform:rotate(4deg) scale(1.05)}}
+
+/* Marquee */
+.marquee{background:var(--k);color:var(--y);overflow:hidden;border-block:3px solid var(--k);padding:14px 0}
+.track{display:flex;width:max-content;animation:scroll 28s linear infinite;font-family:'Anton';font-size:1.5rem;letter-spacing:1px}
+.track span{padding-right:28px;white-space:nowrap}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* Sections */
+section{padding:90px 0}
+.head{text-align:center;max-width:720px;margin:0 auto 50px}
+.eyebrow{display:inline-block;color:var(--r);font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:.9rem;margin-bottom:8px}
+.head h2{font-size:clamp(2.3rem,5vw,3.7rem)}
+.head p{font-size:1.15rem;color:var(--muted);margin-top:12px}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px}
+.card{background:#fff;border:3px solid var(--k);border-radius:var(--rad);padding:26px;box-shadow:6px 6px 0 var(--k);transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 var(--k)}
+.card .em{width:58px;height:58px;display:grid;place-items:center;background:var(--y);border:3px solid var(--k);border-radius:16px;font-size:1.7rem;margin-bottom:16px}
+.card h3{font-size:1.35rem;line-height:1.2;margin-bottom:6px}
+.card p{color:var(--muted)}
+
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;counter-reset:s}
+.step{position:relative;padding-top:34px}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:-22px;left:22px;width:56px;height:56px;border-radius:50%;background:var(--r);color:#fff;font-family:'Anton';font-size:1.8rem;display:grid;place-items:center;border:3px solid var(--k)}
+
+/* Work */
+.work{background:var(--k);color:#fff}
+.work .head p{color:#cfcfcf}
+.work .eyebrow{color:var(--y)}
+.count{color:var(--y)}
+.work-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:28px}
+.work-card{background:#1c1c1c;border:3px solid var(--y);border-radius:var(--rad);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s}
+.work-card:hover{transform:translateY(-6px)}
+.thumb{height:330px;background-color:var(--c);background-image:radial-gradient(rgba(255,255,255,.18) 1.5px,transparent 1.6px);background-size:18px 18px;display:grid;place-items:center;position:relative}
+.mini-phone{width:170px;height:350px;background:#0a0a0a;border-radius:26px;padding:7px;box-shadow:0 18px 30px rgba(0,0,0,.4);transition:transform .3s}
+.work-card:hover .mini-phone{transform:rotate(-3deg) scale(1.03)}
+.mini-screen{width:156px;height:336px;border-radius:20px;overflow:hidden;position:relative;background:#fff}
+.mini-fallback{position:absolute;inset:0;display:grid;place-items:center;font-family:'Anton';font-size:3rem;color:var(--c)}
+.mini-screen iframe{position:absolute;top:0;left:0;width:390px;height:840px;border:0;transform:scale(.4);transform-origin:0 0;pointer-events:none;background:#fff}
+.live{position:absolute;top:14px;left:14px;background:#fff;color:var(--g);font-weight:800;font-size:.78rem;padding:3px 10px;border-radius:999px;border:2px solid var(--k)}
+.work-info{padding:18px 20px 22px}
+.work-info h3{font-size:1.3rem;line-height:1.2}
+.work-info p{color:#bdbdbd;font-size:.95rem;margin:2px 0 10px}
+.visit{color:var(--y);font-weight:700}
+.next-card{border-style:dashed;background:transparent;align-items:center;justify-content:center;text-align:center;padding:30px;min-height:420px}
+.next-card .plus{width:84px;height:84px;border-radius:50%;background:var(--y);color:var(--k);font-family:'Anton';font-size:3rem;display:grid;place-items:center;margin-bottom:16px}
+.next-card h3{font-size:1.5rem}
+.next-card p{color:#bdbdbd;margin:6px 0 18px}
+.more{display:flex;justify-content:center;margin-top:36px}
+
+/* Pricing */
+.pricing{background:var(--y)}
+.price-card{max-width:540px;margin:0 auto;background:#fff;border:4px solid var(--k);border-radius:28px;box-shadow:10px 10px 0 var(--k);padding:36px 32px;text-align:center;position:relative}
+.ribbon{position:absolute;top:-18px;left:50%;transform:translateX(-50%);background:var(--r);color:#fff;font-weight:800;padding:6px 18px;border-radius:999px;border:3px solid var(--k);white-space:nowrap}
+.price{font-family:'Anton';font-size:5.6rem;line-height:1;margin:14px 0 4px}
+.price-card ul{list-style:none;text-align:left;margin:22px auto 28px;max-width:360px}
+.price-card li{padding:9px 0;border-bottom:2px dashed #ddd;font-weight:600;font-size:1.08rem}
+.price-card li::before{content:"✔";display:inline-grid;place-items:center;width:26px;height:26px;background:var(--g);color:#fff;border-radius:50%;margin-right:10px;font-size:.85rem}
+.price-card .btn{width:100%}
+
+/* Enquiry */
+.enq{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.enq h2{font-size:clamp(2.2rem,4.6vw,3.4rem);margin:8px 0 14px}
+.enq p{font-size:1.15rem;color:var(--muted)}
+form.card:hover{transform:none;box-shadow:6px 6px 0 var(--k)}
+label{display:block;font-weight:700;margin:12px 0 5px}
+input,select{width:100%;font:inherit;font-size:1.05rem;padding:12px 14px;border:2.5px solid var(--k);border-radius:12px;background:#fffdf3}
+input:focus,select:focus{outline:3px solid var(--y);outline-offset:1px}
+form .btn{width:100%;margin-top:20px}
+.note{font-size:.85rem;color:#777;margin-top:10px;text-align:center}
+
+/* FAQ */
+.faq{max-width:780px;margin:0 auto}
+details{background:#fff;border:3px solid var(--k);border-radius:16px;margin-bottom:14px;box-shadow:4px 4px 0 var(--k)}
+summary{list-style:none;cursor:pointer;padding:18px 22px;font-weight:700;font-size:1.15rem;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:'Anton';font-size:1.5rem;line-height:1;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 22px 18px;color:var(--muted);font-size:1.05rem}
+
+/* Contact */
+.contact .grid .card{text-align:center}
+.contact .card .em{margin:0 auto 14px}
+.contact .card a{font-weight:700;word-break:break-word}
+.callbar{background:var(--k);padding:30px 0;text-align:center}
+.callbar a{font-family:'Anton';color:var(--y);font-size:clamp(2.2rem,6vw,4rem);display:inline-flex;align-items:center;gap:14px}
+.callbar .ico{width:1em;height:1em}
+.share{display:flex;justify-content:center;margin-top:40px}
+footer{background:#0a0a0a;color:#aaa;text-align:center;padding:26px 20px;font-size:.95rem}
+footer b{color:var(--y)}
+
+/* Floating WhatsApp */
+.fab{position:fixed;right:18px;bottom:18px;z-index:80;display:flex;align-items:center;gap:10px;background:var(--g);color:#fff;font-weight:800;padding:14px 20px;border-radius:999px;border:3px solid var(--k);box-shadow:4px 4px 0 var(--k)}
+.fab::before{content:"";position:absolute;inset:-3px;border-radius:999px;border:3px solid var(--g);animation:pulse 2s infinite;z-index:-1}
+@keyframes pulse{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.35);opacity:0}}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:900px){
+  .nav-links{display:none}
+  .hero-grid,.enq{grid-template-columns:1fr}
+  .hero{padding-top:36px}
+  .steps{grid-template-columns:1fr;gap:44px}
+  .sticker{width:120px;height:120px;right:4%}
+  .sticker span{font-size:2.3rem}
+  section{padding:70px 0}
+  .fab span{display:none}
+  .fab{padding:16px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.1 2 11.2c0 2 .7 3.9 1.9 5.4L3 22l5.6-1.8c1.1.4 2.2.6 3.4.6 5.5 0 10-4.1 10-9.2S17.5 2 12 2zm-4 10.4a1.3 1.3 0 1 1 0-2.6 1.3 1.3 0 0 1 0 2.6zm4 0a1.3 1.3 0 1 1 0-2.6 1.3 1.3 0 0 1 0 2.6zm4 0a1.3 1.3 0 1 1 0-2.6 1.3 1.3 0 0 1 0 2.6z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+</svg>
+
+<!-- NAV -->
+<nav>
+  <div class="wrap nav-in">
+    <a href="#top" class="logo"><span class="hi">पहचान</span><span class="en">WEB</span></a>
+    <div class="nav-links">
+      <a href="#features">Kya milega</a>
+      <a href="#work">Hamare customers</a>
+      <a href="#price">₹999 plan</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a class="btn btn-wa nav-cta" data-wa><svg class="ico"><use href="#i-chat"/></svg>WhatsApp</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill">📍 Mumbai se · har shehar ki dukaan ke liye</span>
+      <h1 class="display">Aapki dukaan ki pehchaan, <span class="mark">ab online</span></h1>
+      <p class="lead">Customer Google par dhoondhe, ek click mein WhatsApp kare, aur seedha aapki dukaan tak pahunche. Website, WhatsApp button, Google Maps aur QR code — sab ek saath.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-wa" data-wa><svg class="ico"><use href="#i-chat"/></svg>WhatsApp par baat karein</a>
+        <a class="btn btn-light" href="#work">Hamara kaam dekhein →</a>
+      </div>
+      <div class="ticks"><span>Mobile-friendly</span><span>Computer ki zaroorat nahi</span><span>Sab hum karenge</span></div>
+    </div>
+
+    <div class="phone-wrap">
+      <div class="sticker"><small>SIRF</small><span>₹999</span></div>
+      <div class="phone">
+        <div class="screen">
+          <span class="demo-tag">DEMO</span>
+          <div class="swap" id="demo">
+            <div class="url">🔒 <span id="d-url">mishrashop.in</span></div>
+            <div class="shop">
+              <span class="shop-ico" id="d-ico">🛒</span>
+              <div><b id="d-name">Mishra General Store</b><small id="d-tag">Sab kuch, ek hi dukaan par</small></div>
+            </div>
+            <div class="wa-mini"><svg class="ico"><use href="#i-chat"/></svg>Chat on WhatsApp</div>
+            <div class="shelf" id="d-shelf"><i></i><i></i><i></i></div>
+            <div class="rows">
+              <div>📍<span><b>Shop Location</b><span id="d-addr">Civil Lines, Prayagraj</span></span></div>
+              <div>🕘<span><b>Opening Hours</b>Mon – Sun: 9 AM – 9 PM</span></div>
+              <div>📞<span><b>Call Us</b>Ek tap mein call</span></div>
+            </div>
+            <div class="mini-map"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="track" id="track"></div>
+</div>
+
+<!-- FEATURES -->
+<section id="features">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow">₹999 mein kya milega</span>
+      <h2 class="display">Chhoti dukaan, badi pehchaan</h2>
+      <p>Wo sab kuch jo ek customer ko aapki dukaan tak laane ke liye chahiye.</p>
+    </div>
+    <div class="grid">
+      <div class="card reveal"><div class="em">🌐</div><h3>Aapki apni website</h3><p>Dukaan ka naam, photos, services aur timing — ek sundar page par, jo har phone par achha dikhe.</p></div>
+      <div class="card reveal"><div class="em">💬</div><h3>WhatsApp button</h3><p>Customer ek tap mein aapse WhatsApp par baat kare. Message pehle se likha hua milta hai.</p></div>
+      <div class="card reveal"><div class="em">📍</div><h3>Google Maps location</h3><p>"Dukaan kahan hai?" — ab ye sawaal nahi. Ek click, seedha raasta aapki dukaan tak.</p></div>
+      <div class="card reveal"><div class="em">🔳</div><h3>Free QR code</h3><p>Counter par lagaiye, visiting card par chhapiye. Scan karte hi aapki website khule.</p></div>
+      <div class="card reveal"><div class="em">📞</div><h3>Ek tap mein call</h3><p>Customer ko number type nahi karna padega — bas tap kare aur call lag jaaye.</p></div>
+      <div class="card reveal"><div class="em">🤝</div><h3>Sab hum karenge</h3><p>Aapko computer nahi aata? Koi baat nahi. Aap bas WhatsApp par details aur photos bhejiye.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section style="padding-top:20px">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow">Kaise hota hai</span>
+      <h2 class="display">Bas 3 aasaan kadam</h2>
+    </div>
+    <div class="steps">
+      <div class="card step reveal"><h3>WhatsApp par "Hi" bhejiye</h3><p>Dukaan ka naam, address, timing aur kuch photos bhej dijiye.</p></div>
+      <div class="card step reveal"><h3>Hum website banayenge</h3><p>Aapki dukaan ke hisaab se design, WhatsApp button aur Google Maps ke saath.</p></div>
+      <div class="card step reveal"><h3>Link aur QR code lijiye</h3><p>Apni website ka link aur QR code customers ke saath share kijiye. Aap online!</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CUSTOMERS -->
+<section class="work" id="work">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow">Hamare customers</span>
+      <h2 class="display"><span class="count" id="count">1</span> dukaan<span id="plural"></span> ab online</h2>
+      <p>Kisi bhi card par click karke asli website dekhiye.</p>
+    </div>
+    <div class="work-grid" id="work-grid"></div>
+    <div class="more"><button class="btn btn-y" id="more-btn" hidden>Aur customers dekhein ↓</button></div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing" id="price">
+  <div class="wrap">
+    <div class="price-card reveal">
+      <span class="ribbon">🔥 Har dukaan ke liye</span>
+      <p style="font-weight:800;letter-spacing:2px;margin-top:10px">SIRF</p>
+      <div class="price">₹999</div>
+      <p style="color:var(--muted)">Aapki dukaan ki poori online pehchaan</p>
+      <ul>
+        <li>Website with WhatsApp button</li>
+        <li>Google Maps location</li>
+        <li>Free QR code</li>
+        <li>Ek tap mein call button</li>
+        <li>Mobile par perfect</li>
+      </ul>
+      <a class="btn btn-wa" data-wa><svg class="ico"><use href="#i-chat"/></svg>Abhi shuru karein</a>
+    </div>
+  </div>
+</section>
+
+<!-- ENQUIRY -->
+<section id="enquiry">
+  <div class="wrap enq">
+    <div class="reveal">
+      <span class="eyebrow">10 second ka kaam</span>
+      <h2 class="display">Details bhariye, WhatsApp khul jayega</h2>
+      <p>Neeche apni dukaan ki jaankari bhariye aur button dabaiye. Aapka message pehle se likha hua WhatsApp par khulega — bas "Send" dabaana hai.</p>
+    </div>
+    <form class="card reveal" id="enq-form">
+      <label for="f-name">Aapka naam</label>
+      <input id="f-name" placeholder="Jaise: Ramesh Mishra" autocomplete="name">
+      <label for="f-shop">Dukaan ka naam</label>
+      <input id="f-shop" placeholder="Jaise: Mishra General Store">
+      <label for="f-type">Business type</label>
+      <select id="f-type">
+        <option value="">Chuniye…</option>
+        <option>Kirana / General Store</option><option>Salon / Beauty Parlour</option>
+        <option>Restaurant / Sweets / Bakery</option><option>Clinic / Medical</option>
+        <option>Mobile / Electronics</option><option>Hardware / Glass / Furniture</option>
+        <option>Tailor / Boutique / Clothing</option><option>Coaching / Classes</option>
+        <option>Doosra</option>
+      </select>
+      <label for="f-city">Shehar / Area</label>
+      <input id="f-city" placeholder="Jaise: Andheri, Mumbai">
+      <button type="submit" class="btn btn-wa"><svg class="ico"><use href="#i-chat"/></svg>WhatsApp par bhejein</button>
+      <p class="note">Ye details kahin save nahi hoti — seedha aapke WhatsApp mein message banta hai.</p>
+    </form>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="padding-top:20px">
+  <div class="wrap">
+    <div class="head reveal"><span class="eyebrow">Sawaal-Jawaab</span><h2 class="display">Aapke sawaal</h2></div>
+    <div class="faq">
+      <details class="reveal"><summary>Mujhe computer nahi aata, kya phir bhi website ban sakti hai?</summary><p>Bilkul. Aapko kuch technical nahi karna. Bas WhatsApp par dukaan ki details aur photos bhejiye, baaki sab hum sambhal lenge.</p></details>
+      <details class="reveal"><summary>QR code se kya fayda hoga?</summary><p>QR code ko counter, board ya visiting card par lagaiye. Customer phone se scan karega aur seedha aapki website khulegi — jahan se wo call, WhatsApp ya location dekh sakta hai.</p></details>
+      <details class="reveal"><summary>Kya website mobile par sahi chalegi?</summary><p>Haan. Hamari har website pehle mobile ke liye banti hai, kyunki zyaadatar customers phone se hi dekhte hain.</p></details>
+      <details class="reveal"><summary>Hamara kaam kaisa hai, kaise dekhein?</summary><p>Upar "Hamare customers" section mein asli dukaanon ki live websites hain. Kisi par bhi click karke dekhiye.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact" style="padding-top:20px">
+  <div class="wrap">
+    <div class="head reveal"><span class="eyebrow">Contact</span><h2 class="display">Baat kijiye, aaj hi</h2></div>
+    <div class="grid">
+      <div class="card reveal"><div class="em">💬</div><h3>Call / WhatsApp</h3><a data-wa class="phone-text">+91 73044 78803</a></div>
+      <div class="card reveal"><div class="em">✉️</div><h3>Email</h3><a id="mail-link" href="mailto:pehchaanweb@gmail.com">pehchaanweb@gmail.com</a></div>
+      <div class="card reveal"><div class="em">📍</div><h3>Address</h3><p style="font-weight:700;color:var(--k)">Mumbai, Maharashtra</p></div>
+    </div>
+    <div class="share reveal">
+      <a class="btn btn-light" id="share-btn" target="_blank" rel="noopener">📤 Kisi dukaandaar dost ko bhejein</a>
+    </div>
+  </div>
+</section>
+
+<div class="callbar">
+  <a id="call-link" href="tel:+917304478803"><svg class="ico"><use href="#i-phone"/></svg>+91 73044 78803</a>
+</div>
+
+<footer>© <span id="yr"></span> <b>पहचान WEB</b> · Mumbai, Maharashtra · Aapki dukaan ki pehchaan, ab online</footer>
+
+<a class="fab" data-wa aria-label="WhatsApp par chat karein"><svg class="ico"><use href="#i-chat"/></svg><span>Chat karein</span></a>
+
+<script>
+/* ===========================================================
+   1) APNI DETAILS — yahan badlein
+   =========================================================== */
+const CONFIG = {
+  phone: "917304478803",          // WhatsApp number (91 + number, bina + ke)
+  email: "pehchaanweb@gmail.com",
+  siteUrl: "https://pehchaanweb.github.io/"   // Website live hone ke baad apna link yahan daalein, jaise "https://pehchaanweb.github.io/"
+};
+
+/* ===========================================================
+   2) CUSTOMERS — naya customer jodne ke liye:
+      ek { ... } line copy karein, comma lagayein, details badlein.
+      color: card ka background rang
+      preview: true = card mein unki website ka live chhota preview
+   =========================================================== */
+const CUSTOMERS = [
+  { name: "N.S. Glass Center", type: "Mirrors & Glass", city: "Nerul, Navi Mumbai", url: "https://skglass.github.io/ns-glass-center/", color: "#0E7490", preview: true },
+  // { name: "Dukaan ka naam", type: "Business type", city: "Area, Shehar", url: "https://...", color: "#B45309", preview: true },
+];
+
+/* ======== Neeche kuch badalne ki zaroorat nahi ======== */
+const SHOW_FIRST = 6;
+
+function siteLink(){
+  if (CONFIG.siteUrl) return CONFIG.siteUrl;
+  if (location.protocol.startsWith("http")) return location.origin + location.pathname;
+  return "";
+}
+function waLink(msg){ return "https://wa.me/" + CONFIG.phone + "?text=" + encodeURIComponent(msg); }
+function defaultMsg(){
+  const l = siteLink();
+  return "Namaste Pehchaan Web! 🙏\nMujhe apni dukaan ki ₹999 wali website banwani hai. Kripya details bhejiye." + (l ? "\n\nAapki website dekhi: " + l : "");
+}
+
+// Saare WhatsApp buttons
+document.querySelectorAll("[data-wa]").forEach(a => { a.href = waLink(defaultMsg()); a.target = "_blank"; a.rel = "noopener"; });
+
+// Share button (dusre dukaandaar ko bhejne ke liye)
+(function(){
+  const l = siteLink();
+  const text = "Dekho! Sirf ₹999 mein dukaan ki website — WhatsApp button, Google Maps location aur free QR code ke saath. 🏪\n" + (l || "WhatsApp: +91 73044 78803");
+  document.getElementById("share-btn").href = "https://wa.me/?text=" + encodeURIComponent(text);
+})();
+
+// Enquiry form -> WhatsApp
+document.getElementById("enq-form").addEventListener("submit", e => {
+  e.preventDefault();
+  const v = id => document.getElementById(id).value.trim();
+  let msg = "Namaste Pehchaan Web! 🙏\nMujhe ₹999 wali website banwani hai.\n";
+  if (v("f-name")) msg += "\n👤 Naam: " + v("f-name");
+  if (v("f-shop")) msg += "\n🏪 Dukaan: " + v("f-shop");
+  if (v("f-type")) msg += "\n🏷️ Business: " + v("f-type");
+  if (v("f-city")) msg += "\n📍 Shehar: " + v("f-city");
+  const l = siteLink(); if (l) msg += "\n\nAapki website se aaya hoon: " + l;
+  window.open(waLink(msg), "_blank", "noopener");
+});
+
+// Customers render
+let expanded = false;
+function initials(n){ return n.replace(/\./g,"").split(/\s+/).filter(Boolean).slice(0,2).map(w => w[0]).join("").toUpperCase(); }
+function renderWork(){
+  const list = expanded ? CUSTOMERS : CUSTOMERS.slice(0, SHOW_FIRST);
+  const cards = list.map(c => `
+    <a class="work-card reveal" href="${c.url}" target="_blank" rel="noopener" style="--c:${c.color || "#333"}">
+      <div class="thumb">
+        <span class="live">● LIVE</span>
+        <div class="mini-phone"><div class="mini-screen">
+          <div class="mini-fallback">${initials(c.name)}</div>
+          ${c.preview !== false ? `<iframe src="${c.url}" loading="lazy" tabindex="-1" title="${c.name} preview"></iframe>` : ""}
+        </div></div>
+      </div>
+      <div class="work-info"><h3>${c.name}</h3><p>${c.type} · ${c.city}</p><span class="visit">Website dekhein →</span></div>
+    </a>`).join("");
+  const next = `
+    <a class="work-card next-card reveal" href="${waLink(defaultMsg())}" target="_blank" rel="noopener">
+      <div class="plus">+</div>
+      <h3>Agla naam aapki dukaan ka?</h3>
+      <p>Sirf ₹999 mein aap bhi online aaiye.</p>
+      <span class="btn btn-wa"><svg class="ico"><use href="#i-chat"/></svg>WhatsApp karein</span>
+    </a>`;
+  document.getElementById("work-grid").innerHTML = cards + next;
+  const btn = document.getElementById("more-btn");
+  btn.hidden = expanded || CUSTOMERS.length <= SHOW_FIRST;
+  observe();
+}
+document.getElementById("more-btn").addEventListener("click", () => { expanded = true; renderWork(); });
+document.getElementById("count").textContent = CUSTOMERS.length;
+document.getElementById("plural").textContent = CUSTOMERS.length > 1 ? "ein" : "";
+
+// Hero demo phone
+const DEMOS = [
+  { n:"Mishra General Store", t:"Sab kuch, ek hi dukaan par", u:"mishrashop.in", i:"🛒", a:"Civil Lines, Prayagraj", h:0 },
+  { n:"Sharma Beauty Salon", t:"Naya look, naya aap", u:"sharmasalon.in", i:"✂️", a:"Andheri West, Mumbai", h:280 },
+  { n:"N.S. Glass Center", t:"Mirrors aur toughened glass", u:"skglass.github.io", i:"🪞", a:"Nerul, Navi Mumbai", h:170 },
+  { n:"Gupta Sweets", t:"Desi ghee ki mithaas", u:"guptasweets.in", i:"🍬", a:"Dadar, Mumbai", h:40 }
+];
+let di = 0;
+setInterval(() => {
+  const box = document.getElementById("demo");
+  box.classList.add("fade");
+  setTimeout(() => {
+    di = (di + 1) % DEMOS.length; const d = DEMOS[di];
+    document.getElementById("d-name").textContent = d.n;
+    document.getElementById("d-tag").textContent = d.t;
+    document.getElementById("d-url").textContent = d.u;
+    document.getElementById("d-ico").textContent = d.i;
+    document.getElementById("d-addr").textContent = d.a;
+    document.getElementById("d-shelf").style.filter = "hue-rotate(" + d.h + "deg)";
+    box.classList.remove("fade");
+  }, 350);
+}, 3200);
+
+// Marquee
+const TYPES = ["KIRANA","SALON","GLASS CENTER","TAILOR","CLINIC","BAKERY","MOBILE SHOP","HARDWARE","COACHING","RESTAURANT","BOUTIQUE","SWEETS"];
+document.getElementById("track").innerHTML = [...TYPES, ...TYPES].map(t => `<span>${t} ✦</span>`).join("");
+
+// Scroll reveal
+let io;
+function observe(){
+  if (!("IntersectionObserver" in window)) { document.querySelectorAll(".reveal").forEach(el => el.classList.add("in")); return; }
+  io = io || new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: .12 });
+  document.querySelectorAll(".reveal:not(.in)").forEach(el => io.observe(el));
+}
+
+document.getElementById("yr").textContent = new Date().getFullYear();
+renderWork();
+</script>
+</body>
+</html>
